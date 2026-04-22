@@ -1,0 +1,9 @@
+distrokid_cookies.json
+distrokid_config.json
+*.pyc
+__pycache__/
+dist/
+build/
+*.spec
+dk_*.png
+dk_page_source.html
